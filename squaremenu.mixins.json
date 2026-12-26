@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.squaremenu.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["EspMixin", "VelocityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
